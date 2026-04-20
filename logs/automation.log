@@ -1,0 +1,134 @@
+2026-04-20 14:49:37 DEBUG TestNG:82 - suiteXmlPath: "C:\Users\10740120\IdeaProjects\HDFramework\master.xml"
+2026-04-20 14:49:37 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\10740120\IdeaProjects\HDFramework\master.xml
+
+2026-04-20 14:49:48 INFO  TC001_AccountRegistrationTest:17 - ****Starting the TCO001_AccountRegistrationTest****
+2026-04-20 14:49:50 INFO  TC001_AccountRegistrationTest:20 - Clicked on My Account Link...
+2026-04-20 14:49:51 INFO  TC001_AccountRegistrationTest:22 - Clicked on Register Link...
+2026-04-20 14:49:51 INFO  TC001_AccountRegistrationTest:26 - Providing customer details...
+2026-04-20 14:49:54 INFO  TC001_AccountRegistrationTest:42 - Validating expected message...
+2026-04-20 14:49:54 INFO  TC001_AccountRegistrationTest:47 - Message is validated and correct
+2026-04-20 14:49:54 INFO  TC001_AccountRegistrationTest:63 - **** Finished TC001_AccountRegistrationTest ****
+2026-04-20 14:49:57 INFO  TC002_AccountLoginTest:13 - ****Starting the TC002_AccountLoginTest****
+2026-04-20 14:50:00 INFO  TC002_AccountLoginTest:19 - Clicked on login button
+2026-04-20 14:50:06 INFO  TC002_AccountLoginTest:39 - ****Finished TC002_AccountLoginTest****
+2026-04-20 17:55:32 DEBUG TestNG:82 - suiteXmlPath: "C:\Users\10740120\AppData\Local\JetBrains\IntelliJIdea2025.3\temp-testng-customsuite.xml"
+2026-04-20 17:55:32 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\10740120\AppData\Local\JetBrains\IntelliJIdea2025.3\temp-testng-customsuite.xml
+
+2026-04-20 17:55:32 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-04-20 17:55:32 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-04-20 17:55:32 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-04-20 17:55:33 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-04-20 17:55:33 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-04-20 17:55:33 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-04-20 17:55:33 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-04-20 17:55:33 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-04-20 17:55:33 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-04-20 17:55:33 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-04-20 17:55:33 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-04-20 17:55:33 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-04-20 17:55:33 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-04-20 17:55:33 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-04-20 17:55:33 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-04-20 17:55:33 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-04-20 17:55:33 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-04-20 17:55:33 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-04-20 17:55:33 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-04-20 17:55:33 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-04-20 17:55:33 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-04-20 17:55:33 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-04-20 17:55:33 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-04-20 17:55:33 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-04-20 17:55:33 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-04-20 17:55:33 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-04-20 17:55:33 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-04-20 17:55:33 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-04-20 17:55:33 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-04-20 17:55:33 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-04-20 17:55:33 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-04-20 17:55:33 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-04-20 17:55:33 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-04-20 17:55:33 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-04-20 17:55:33 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-04-20 17:55:33 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-04-20 17:55:33 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-04-20 17:55:33 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-04-20 17:55:33 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-04-20 17:55:33 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-04-20 17:55:33 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-04-20 17:55:33 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-04-20 17:55:33 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-04-20 17:55:33 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-04-20 17:55:33 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-04-20 17:55:33 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-04-20 17:55:33 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-04-20 17:55:33 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-04-20 17:55:33 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-04-20 17:55:33 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-04-20 17:55:33 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-04-20 17:55:33 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-04-20 17:55:33 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-04-20 17:55:33 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-04-20 17:55:33 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-04-20 17:55:33 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-04-20 17:55:33 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-04-20 17:55:33 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-04-20 17:55:33 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-04-20 17:55:33 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-04-20 17:55:33 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-04-20 17:55:33 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-04-20 17:55:33 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-04-20 17:55:33 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-04-20 17:55:33 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-04-20 17:55:33 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-04-20 17:55:33 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-04-20 17:55:33 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-04-20 17:55:33 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-04-20 17:55:33 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-04-20 17:55:33 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-04-20 17:55:33 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-04-20 17:55:33 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-04-20 17:55:33 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-04-20 17:55:33 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-04-20 17:55:33 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-04-20 17:55:33 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/_rels/workbook.xml.rels
+2026-04-20 17:55:33 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+2026-04-20 17:55:33 DEBUG PackageRelationshipCollection:307 - Parsing relationship: /_rels/.rels
+2026-04-20 17:55:33 DEBUG POIXMLFactory:65 - using default POIXMLDocumentPart for http://schemas.openxmlformats.org/officeDocument/2006/relationships/printerSettings
+2026-04-20 17:55:45 DEBUG TestNG:82 - suiteXmlPath: "C:\Users\10740120\IdeaProjects\HDFramework\master.xml"
+2026-04-20 17:55:45 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\10740120\IdeaProjects\HDFramework\master.xml
+
+2026-04-20 17:55:51 INFO  TC001_AccountRegistrationTest:17 - ****Starting the TCO001_AccountRegistrationTest****
+2026-04-20 17:55:51 INFO  TC001_AccountRegistrationTest:20 - Clicked on My Account Link...
+2026-04-20 17:55:52 INFO  TC001_AccountRegistrationTest:22 - Clicked on Register Link...
+2026-04-20 17:55:52 INFO  TC001_AccountRegistrationTest:26 - Providing customer details...
+2026-04-20 17:55:57 INFO  TC001_AccountRegistrationTest:42 - Validating expected message...
+2026-04-20 17:55:57 INFO  TC001_AccountRegistrationTest:47 - Message is validated and correct
+2026-04-20 17:55:57 INFO  TC001_AccountRegistrationTest:63 - **** Finished TC001_AccountRegistrationTest ****
+2026-04-20 17:56:00 INFO  TC002_AccountLoginTest:13 - ****Starting the TC002_AccountLoginTest****
+2026-04-20 17:56:02 INFO  TC002_AccountLoginTest:19 - Clicked on login button
+2026-04-20 17:56:05 INFO  TC002_AccountLoginTest:39 - ****Finished TC002_AccountLoginTest****
+2026-04-20 18:12:23 DEBUG TestNG:82 - suiteXmlPath: "C:\Users\10740120\IdeaProjects\HDFramework\master.xml"
+2026-04-20 18:12:28 INFO  TC001_AccountRegistrationTest:17 - ****Starting the TCO001_AccountRegistrationTest****
+2026-04-20 18:12:28 INFO  TC001_AccountRegistrationTest:20 - Clicked on My Account Link...
+2026-04-20 18:12:29 INFO  TC001_AccountRegistrationTest:22 - Clicked on Register Link...
+2026-04-20 18:12:29 INFO  TC001_AccountRegistrationTest:26 - Providing customer details...
+2026-04-20 18:12:31 INFO  TC001_AccountRegistrationTest:42 - Validating expected message...
+2026-04-20 18:12:31 INFO  TC001_AccountRegistrationTest:47 - Message is validated and correct
+2026-04-20 18:12:31 INFO  TC001_AccountRegistrationTest:63 - **** Finished TC001_AccountRegistrationTest ****
+2026-04-20 18:12:35 INFO  TC002_AccountLoginTest:13 - ****Starting the TC002_AccountLoginTest****
+2026-04-20 18:12:36 INFO  TC002_AccountLoginTest:19 - Clicked on login button
+2026-04-20 18:12:38 INFO  TC002_AccountLoginTest:39 - ****Finished TC002_AccountLoginTest****
+2026-04-20 19:58:53 DEBUG TestNG:82 - suiteXmlPath: "C:\Users\10740120\IdeaProjects\HDFramework\master.xml"
+2026-04-20 19:58:59 INFO  TC001_AccountRegistrationTest:17 - ****Starting the TCO001_AccountRegistrationTest****
+2026-04-20 19:58:59 INFO  TC001_AccountRegistrationTest:20 - Clicked on My Account Link...
+2026-04-20 19:59:00 INFO  TC001_AccountRegistrationTest:22 - Clicked on Register Link...
+2026-04-20 19:59:00 INFO  TC001_AccountRegistrationTest:26 - Providing customer details...
+2026-04-20 19:59:01 INFO  TC001_AccountRegistrationTest:42 - Validating expected message...
+2026-04-20 19:59:03 INFO  TC001_AccountRegistrationTest:47 - Message is validated and correct
+2026-04-20 19:59:03 INFO  TC001_AccountRegistrationTest:63 - **** Finished TC001_AccountRegistrationTest ****
+2026-04-20 19:59:07 INFO  TC002_AccountLoginTest:13 - ****Starting the TC002_AccountLoginTest****
+2026-04-20 19:59:08 INFO  TC002_AccountLoginTest:19 - Clicked on login button
+2026-04-20 19:59:10 INFO  TC002_AccountLoginTest:39 - ****Finished TC002_AccountLoginTest****
